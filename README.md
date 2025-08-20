@@ -1,0 +1,3 @@
+#TIC-TAC-TOE
+
+This is a two-player Tic Tac Toe game built in C++. It features a Player class that stores each player’s name, mark, and score, along with a Board class responsible for displaying the board, placing marks, and checking for wins. Players take turns until either one wins or the match ends in a draw. When a player wins, their score is updated, and the game can be replayed until the players choose to stop.
